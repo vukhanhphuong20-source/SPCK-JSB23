@@ -1,0 +1,95 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  padding-top: 120px;
+  background-color: #f4f4f4;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 999;
+}
+
+.top-header {
+  background-color: #ffffff;
+  padding: 10px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #000;
+}
+
+.logo {
+  color: #bc4749;
+}
+
+.contact-top {
+  font-size: 13px;
+}
+
+.btn-apply {
+  background-color: #bc4749;
+  border: #f4f4f4 solid 1px;
+  border-radius: 20%;
+  color: white;
+  padding: 8px 15px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+nav {
+  background-color: #226f54;
+  padding: 10px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-right: 20px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+nav a:hover, nav a.active {
+  color: #01110a;
+}
+
+.search-box input {
+  padding: 5px;
+}
+
+.hero-banner {
+  background-color: #bc4749;
+  color: white;
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.hero-banner h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.hero-banner p {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
