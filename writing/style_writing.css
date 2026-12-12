@@ -94,14 +94,8 @@ nav a.active {
 }
 
 .container {
-  width: 600px;
-  max-width: 90%; 
-  height: auto; 
-  background-color: #ffffff;
-  border: 1px solid #e5e0d8;
-  border-radius: 20px;
-  padding: 35px 40px;
-  font-family: sans-serif;
+  flex: 1;
+  padding: 35px;
 }
 
 
@@ -114,21 +108,23 @@ nav a.active {
 }
 
 .container > div {
-  margin-bottom: 16px;
+  margin-bottom: 22px;
 }
 
 .container label {
-  display: inline-block;
+  display: block;
   font-size: 14px;
   font-weight: 600;
   color: #444;
   margin-bottom: 6px;
+  margin-top: 14px;
 }
 
 
 .container input,
 .container textarea {
   width: 100% !important; 
+  display: block;
   height: 44px;
   padding: 10px 14px;
   border: 1px solid #d1d5db;
@@ -137,6 +133,7 @@ nav a.active {
   background-color: #ffff;
   box-sizing: border-box; 
   outline: none;
+  
 }
 
 

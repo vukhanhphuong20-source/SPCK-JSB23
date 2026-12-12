@@ -93,6 +93,84 @@ nav a.active {
   margin-bottom: 15px;
 }
 
+.container {
+  width: 600px;
+  justify-content: center;
+  margin-left: 350px;
+  max-width: 90%; 
+  height: auto; 
+  background-color: #ffffff;
+  border: 1px solid #e5e0d8;
+  border-radius: 20px;
+  padding: 35px 40px;
+  font-family: sans-serif;
+}
+
+
+.container h1 {
+  text-align: center;
+  color: #2f4f2f;
+  font-size: 28px;
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+.container > div {
+  margin-bottom: 16px;
+}
+
+.container label {
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 6px;
+}
+
+
+.container input,
+.container textarea {
+  width: 100% !important; 
+  height: 44px;
+  padding: 10px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 14px;
+  background-color: #ffff;
+  box-sizing: border-box; 
+  outline: none;
+}
+
+
+.container textarea {
+  height: 100px !important;
+  resize: vertical;
+  font-family: inherit;
+}
+
+
+.container input:focus,
+.container textarea:focus {
+  background-color: #ffffff;
+}
+
+.container button {
+  width: 100%;
+  height: 46px;
+  margin-top: 8px;
+  background-color: #568f56;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.container button:hover {
+  background-color: #437343;
+}
+
 
 footer {
   background-color: #226f54;
